@@ -1,6 +1,5 @@
 # TimeControl Wiki
 
-Navigation
 * [[Home]]
 * [[Installation]]
 * [[Configurations]]
