@@ -8,7 +8,7 @@ This will cover most of the configurations but yet also the most important ones.
 
 The default world settings are located within the _config.yml_ file. The first time a world gets affected by the plugin there will be no specified settings for that world so those values will be used as template. After that those values will have no effect for that world anymore hence there will be individual settings within the _worldConfigurations.yml_ file for that world from now on. 
 
-We will not bother about _minecraft-day-start-tick_ or _minecraft-day-length_ in this section. Please see the [Advanced Configurations](https://github.com/Alex39099/TimeControl/wiki/Configurations/_edit#minecraft-day-start-tick--minecraft-day-length) for that. Apart from that a world has the following attributes:
+We will not bother about _minecraft-day-start-tick_ or _minecraft-day-length_ in this section. Please see the [Advanced Configurations](https://github.com/Alex39099/TimeControl/wiki/Configurations#minecraft-day-start-tick--minecraft-day-length) for that. Apart from that a world has the following attributes:
 
 | Name | Type | Special Properties | Description |
 | --- | --- | --- | --- |
