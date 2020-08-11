@@ -8,7 +8,7 @@ This will cover most of the configurations but yet also the most important ones.
 
 The default world settings are located within the _config.yml_ file. The first time a world gets affected by the plugin there will be no specified settings for that world so those values will be used as template. After that those values will have no effect for that world anymore hence there will be individual settings within the _worldConfigurations.yml_ file for that world from now on. 
 
-We will not bother about _minecraft-day-start-tick_ or _minecraft-day-length_ in this section. Please see the [Advanced Configurations] for that. Apart from that a world has the following attributes:
+We will not bother about _minecraft-day-start-tick_ or _minecraft-day-length_ in this section. Please see the [Advanced Configurations](https://github.com/Alex39099/TimeControl/wiki/Configurations/_edit#minecraft-day-start-tick--minecraft-day-length) for that. Apart from that a world has the following attributes:
 
 | Name | Type | Special Properties | Description |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ We will not bother about _minecraft-day-start-tick_ or _minecraft-day-length_ in
 | sleeping-night-time-multiplier | Integer | must be at least -1 | Time-Multiplier if world is sleeping during night |
 | sleeping-storm-time-multiplier | Integer | must be at least -1 | Storm-Time-Multiplier if world is sleeping during thunder |
 
-For information about changing those attributes via commands (recommended), please see the [commands section]. Note that the default world settings located in the _config.yml_ cannot be changed via command.
+For information about changing those attributes via commands (recommended), please see [[Commands]]. Note that the default world settings located in the _config.yml_ cannot be changed via command.
 
 
 ### day-length & night-length
