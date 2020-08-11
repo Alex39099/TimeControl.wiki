@@ -1,5 +1,7 @@
+# TimeControl Wiki
+
 Navigation
-* [[TimeControl Wiki]]
+* [[Home]]
 * [[Installation]]
 * [[Configurations]]
   * [Basic Configurations][Basic configuration]
