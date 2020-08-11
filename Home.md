@@ -1,3 +1,5 @@
+# TimeControl Wiki
+
 Navigation
 * [[Home]]
 * [[Installation]]
