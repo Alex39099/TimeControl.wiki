@@ -5,7 +5,7 @@ If you encounter any problems enabling or running the plugin please make sure to
 - use the latest version of the plugin.
 - use the latest Spigot or Paper MC version of a Minecraft version the plugin supports.
  
-The currently supported versions are always updated on the [plugin page on Spigot](https://www.spigotmc.org/resources/phantomspawncontrol-1-13-x-1-15-x.71538/). 
+The currently supported versions are always updated on the [plugin page on Spigot](https://www.spigotmc.org/resources/timecontrol-1-13-x-1-16-x.70363/). 
 
 **Please do only report bugs if you made sure to follow these steps first!**
 
