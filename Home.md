@@ -1,4 +1,4 @@
-# TimeControl Wiki
+### TimeControl Wiki
 
 * [[Home]]
 * [[Installation]]
