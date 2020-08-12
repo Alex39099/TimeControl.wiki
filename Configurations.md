@@ -42,6 +42,8 @@ For example if you set _sleeping-night-time-multiplier_ to 20 a full night with 
 
 A thunderstorm has a default weather duration of around about 17000 ticks. Let assume you set _sleeping-storm-time-multiplier_ to 60 for instance. Then a thunderstorm of 17000 ticks will take only 17000 / 60 = 283,33 ticks to sleep through (which is about 14 seconds).
 
+A final note to the sleeping mechanics: The mechanic will stop at any time if less people are sleeping than needed. This can happen if a player leaves his bed or someone joins into the world. Unfortunately tho Minecraft will kick all out of bed if everyone is either sleeping or "hard sleeping ignored". With the second I mean players that are sleeping ignored within the Spigot API. This can be done by other plugins, for example Essentials if a player has the permission essentials.sleepingignored. Therefore in this case the sleeping process will not be interrupted. **I recommend to only use the provided methods of this plugin to set players as sleeping ignored.**
+
 ## World Exceptions & deactivate_empty_worlds
 
 The world exceptions options are located within the _config.yml_ file. You can either exclude a world by name or by environment (overworld, nether, end). If a world is excluded the plugin will have no effect on it in any way.
