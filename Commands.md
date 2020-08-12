@@ -8,7 +8,7 @@ The following is a list of all commands.
 | --- | --- | --- |
 | ``/timecontrol`` | credits | -/- |
 | ``/timecontrol reload`` | reloads the plugin | -/- |
-| ``/timecontrol set <option> <value> [world]`` | Sets the option to the given value | If not specified the player's current world is used  |
+| ``/timecontrol set <option> <value> [world]`` | sets the option to the given value | If not specified the player's current world is used  |
 | ``/timecontrol debug`` | shows some debug messages including world stats | -/- |
-| ``/timecontrol uninstall`` | (Re-)enables gamerule doDaylightCycle for all currently affected worlds and disables the plugin | Can only be performed via console |
+| ``/timecontrol uninstall`` | (re-)enables gamerule doDaylightCycle for all currently affected worlds and disables the plugin | Can only be performed via console |
 
