@@ -1,6 +1,6 @@
 # Commands
 
-All commands support tab completion and have their own help command. Just type "help" as first parameter of the command. Parameter surrounded by [] are optional.
+All commands support tab completion and have their own help command. Just type "help" as first parameter of the command. Parameter surrounded by [] are optional. ``/tc`` can be used as alias for ``/timectonrol``
 
 The following is a list of all commands. 
 
