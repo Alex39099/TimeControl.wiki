@@ -4,7 +4,7 @@ The following is a list of all permissions.
 
 | Category | Permission | Description | default |
 | --- | --- | --- | --- |
-| General | timecontrol.sleepingignored | Player will be not required to sleep | None |
+| General | timecontrol.sleepingignored | Player will not be required to sleep | None |
 | General | timecontrol.sleep.actionbar | Allows to be notified by sleeping players via actionbar | Everyone |
 | General | timecontrol.sleep.chat | Allows to be notified by sleeping players via chat | Everyone |
 | --- | --- | --- | --- |
