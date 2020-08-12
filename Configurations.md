@@ -60,6 +60,10 @@ After you did everything explained within this section you are now ready to star
 
 Now lets get into the more advanced settings of the plugin.
 
+## check-delay
+
+This is just the delay between to time updates.
+
 ## minecraft-day-start-tick & minecraft-day-length
 
 The missing part of the attributes table of a world configuration within the Basic Configurations is the following:
