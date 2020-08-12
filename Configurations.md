@@ -62,7 +62,7 @@ Now lets get into the more advanced settings of the plugin.
 
 ## check-delay
 
-This is just the delay between to time updates.
+This is just the delay between to time updates. The lower the smoother of course but you can decide what suits you best.
 
 ## minecraft-day-start-tick & minecraft-day-length
 
