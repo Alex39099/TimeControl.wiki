@@ -20,3 +20,5 @@ The following is a list of all permissions.
 | Admin | timecontrol.set.neededsleeppercentage | Allows to change needed-sleep-percentage | Operator |
 | Admin | timecontrol.set.sleepingnighttimemultiplier | Allows to change sleeping-night-time-multiplier | Operator |
 | Admin | timecontrol.set.sleepingstormtimemultiplier | Allows to change sleeping-storm-time-multiplier | Operator |
+
+Please note that _timecontrol.*_ will only give permissions in the Admin category.
