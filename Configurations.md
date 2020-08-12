@@ -4,7 +4,7 @@ The default _config.yml_ can be looked at the [plugin's Spigot page](https://www
 
 # Basic Configurations
 
-This will cover most of the configurations but yet also the most important ones.
+This will cover most of the configurations but yet also the most important ones for a first setup.
 
 ## (Default) World Settings
 
