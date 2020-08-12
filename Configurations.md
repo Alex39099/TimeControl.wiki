@@ -26,9 +26,11 @@ For information about changing those attributes via commands (recommended), plea
 Those values represent the flat amount of day-time & night-time. For example if you set _day-length_ to 24000 it will simply be day for exactly 24000 ticks.
 
 ### needed-sleep-percentage
-This value determines the percentage of players that are needed for a world to count as sleeping. A hundred percent is represented by all players in a world that are not sleeping ignored. 
+This value determines the percentage of players that are needed for a world to count as sleeping. A hundred percent is represented by all players in a world that are not sleeping ignored. There must always be at least one player sleeping before anything happens. 
 
 A world will count as sleeping if more or equal players are sleeping than needed.
+
+Settings this value to 0 will disable sleeping mechanics. However players will still be able to lay in bed.
 
 ### sleeping-night-time-multiplier & sleeping-storm-time-multiplier
 
