@@ -1,6 +1,6 @@
 # Configurations
 
-The default _config.yml_ is updated on the [plugin's spigot page](https://www.spigotmc.org/resources/timecontrol-1-13-x-1-16-x.70363/).
+The default _config.yml_ can be looked at the [plugin's Spigot page](https://www.spigotmc.org/resources/timecontrol-1-13-x-1-16-x.70363/).
 
 # Basic Configurations
 
