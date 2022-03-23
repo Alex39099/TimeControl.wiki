@@ -20,7 +20,8 @@ If the plugin is not yet configured you will get an error message in the console
 
 **Important Information:**
 - Java 11 or higher is required to run the plugin since v4.1.1. 
-- Do not re-enable doDaylightCycle manually for any effected world or it will create funky behaviour.
+- Do not re-enable doDaylightCycle or set playersSleepingPercentage back to 100 manually for any effected world or it will create funky behavior.
+- In order to disable the action bar message 'No amount of rest can pass this night' you will need to install [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
 - Reloading should be supported but nevertheless it is never a good idea to reload your server.
 
 ### Debug Mode
